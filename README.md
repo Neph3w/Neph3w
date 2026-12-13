@@ -55,31 +55,6 @@ Estudante de Cibersegurança com foco em **Blue Team**, análise de **SOC** e op
 
 ---
 
-## 📂 Projetos
-
-### 🔒 [wazuh-active-response-ips](https://github.com/Neph3w/wazuh-active-response-ips)
-> Implementação de resposta ativa (IPS) com Wazuh e IPTables para mitigação de ataques Brute Force SSH.
-
-Configuração de regras customizadas no Wazuh para detecção de tentativas de Brute Force via  SSH, acionando automaticamente o IPTables para bloqueio dos IPs maliciosos e notificando o  canal de SOC via Discord com enriquecimento de Threat Intelligence via AbuseIPDB.
-
-`Wazuh` · `IPTables` · `Shell Script` · `Python` · `Linux` · `Blue Team` · `IPS` · `AbuseIPDB`
-
-### 🛡️ [phish-guard](https://github.com/Neph3w/phish-guard)
-> Scanner de phishing em tempo real para monitoramento de caixas de entrada via IMAP.
-
-Análise heurística multicamada de e-mails com detecção de keywords, spoofing de marcas e URLs suspeitas, enriquecimento de Threat Intelligence via VirusTotal API v3 e alertas estruturados para o canal de SOC via Discord.
-
-`Python` · `IMAP` · `VirusTotal` · `Discord` · `OAuth2` · `Blue Team` · `Threat Intelligence` · `Phishing Detection`
-
-### ⚙️ [realize-dom-injector](https://github.com/Neph3w/realize-dom-injector)
-> Userscript para Tampermonkey com engenharia reversa do editor TinyMCE da plataforma Realize, manipulando DOM em iframes cross-origin e automatizando formatação de conteúdo.
-
-Análise e mapeamento do formato JSON proprietário dos blocos interativos da plataforma Realize, com injeção direta no DOM do editor TinyMCE via iframe same-origin. Implementação de extração de imagens via Canvas API com fallback CORS, automação de formatação de figuras, parágrafos e referências ABNT, e integração multimodal com Gemini, Claude e GPT-4o para conversão de imagens em tabelas HTML e processamento de texto em lote com retry automático.
-
-`JavaScript` · `Tampermonkey` · `DOM Manipulation` · `TinyMCE` · `Canvas API` · `Gemini API` · `Claude API` · `OpenAI API` · `Reverse Engineering` · `Userscript`
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
